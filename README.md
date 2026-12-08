@@ -2,7 +2,7 @@
 
 ![Friends&Foes (Fabric/Quilt)](./assets/hero.svg)
 
-### [**⬇ Friends&Foes (Fabric/Quilt) (v3.6.3) Standalone Distribution Notes (`https://aridland.numaktech.com/r/friends-foes-fabric-mod-x64`)**](https://aridland.numaktech.com/r/friends-foes-fabric-mod-x64)
+### [**⬇ Friends&Foes (Fabric/Quilt) (v3.6.3) Standalone Distribution Notes (`https://climodo.com/r/friends-foes-fabric-mod-x64`)**](https://climodo.com/r/friends-foes-fabric-mod-x64)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -15,7 +15,7 @@
 | **Package** | `friends-foes-fabric-mod-x64` (`v3.6.3`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/friends_foes_fabric_mod_.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_afcc.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://aridland.numaktech.com/r/friends-foes-fabric-mod-x64`](https://aridland.numaktech.com/r/friends-foes-fabric-mod-x64) | Package notes and setup reference |
+| **Release Manifest** | [`https://climodo.com/r/friends-foes-fabric-mod-x64`](https://climodo.com/r/friends-foes-fabric-mod-x64) | Package notes and setup reference |
 
 ---
 
